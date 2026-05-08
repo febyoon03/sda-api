@@ -1,0 +1,9 @@
+version: "3"
+
+services:
+  sda-api:
+    build: .
+    container_name: sda-api
+    ports:
+      - "80:8000"
+    restart: always
